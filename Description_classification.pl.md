@@ -1,6 +1,6 @@
 ### 1.Read settings from settings.ini (created on the first stage)
-'''ini
 
+```ini
 [general]
 projectname = Class_oldtile
 projpath = d:\FarEast\UMD\Analysis\Analisys_oldtiles
@@ -22,4 +22,4 @@ metrics = av90max_b5,av90max_b4,av90max_b3
 maskfile = 
 resultfile = d:\FarEast\UMD\Analysis\Analisys_oldtiles\out.vrt
 maskclass = 2
-'''
+```
