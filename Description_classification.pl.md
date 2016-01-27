@@ -1,5 +1,5 @@
-1.Read settings from settings.ini (created on the first stage)
-    
+# 1.Read settings from settings.ini (created on the first stage)
+
 [general]
 projectname = Class_oldtile
 projpath = d:\FarEast\UMD\Analysis\Analisys_oldtiles
