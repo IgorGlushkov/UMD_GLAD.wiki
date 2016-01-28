@@ -24,3 +24,25 @@ maskfile = c:\test\mask #[optional] mask file
 resultfile = c:\test\out.vrt #[optional] result .vrt files 
 maskclass = 2 #[optional] mask value
 ```
+
+### 2.Calculate extent and rasterize sample data (target/background.shp) 
+
+```perl
+for my $tile (@tilelist)
+{
+$h=substr $tile,0,3; # push(@harray, $h);
+$v=substr $tile,4,3; #push(@varray, $v);
+#print "$hmin, $vmin, $hmax, $vmax\n";
+print "Rasterize background samples for $tile tile.\n";
+$ulx=$ulxgrid+$h*$tileside*$pixelsize;
+$uly=$ulygrid-$v*$tileside*$pixelsize;
+$lrx=$ulx+$tileside*$pixelsize;
+$lry=$uly-$tileside*$pixelsize;
+
+print "gdal_rasterize -burn 1 -of EHdr -ot Byte -te $ulx $lry $lrx $uly -ts $tileside $tileside -l background $proj\\background.shp $proj\\$tile.bil  \n";
+system("gdal_rasterize -burn 1 -of EHdr -ot Byte -te $ulx $lry $lrx $uly -ts $tileside $tileside -l background $proj\\background.shp $proj\\$tile.bil");
+print "Rasterize target samples for $tile tile.\n";
+print "gdal_rasterize -burn 2 -l target $proj\\target.shp $proj\\$tile.bil  \n";
+system("gdal_rasterize -burn 2 -l target $proj\\target.shp $proj\\$tile.bil");
+}
+```
