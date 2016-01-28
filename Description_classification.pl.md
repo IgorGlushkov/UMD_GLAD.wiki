@@ -30,7 +30,7 @@ maskclass = 2 #[optional] mask value
 ```perl
 @tilelist=readpipe("dir $metrics /A:D /O:N /B"); foreach (@tilelist) {chomp;} #read metric dir
 ...
-# if not specific metric list used default metrics from /config folder
+# if not specific metric list exist, used default metrics from /config folder
 $list="
 ";
 if (-e "config/metric16u.txt") {
@@ -44,7 +44,7 @@ if (-e "config/metric16u.txt") {
 	}
  else {print ("Using default 16-bit u metrics list");
 @list16u=split('\n',$list); shift(@list16u); $num16u=@list16u;}
-#metric liste stored in .txt
+#metric lists stored in .txt
 open (OUT, ">metric_list.txt");
 print OUT"X1\ttraining\n"; $inc=2;
 foreach (@mainlist){print OUT "X$inc\t$_\n"; ++$inc;}
@@ -53,7 +53,10 @@ foreach (@list16s) {print OUT "X$inc\t$_\n"; ++$inc;}
 foreach (@list16u) {print OUT "X$inc\t$_\n"; ++$inc; print OUT "X$inc\t$_\_3x3\n"; ++$inc; print OUT "X$inc\t$_\_5x5\n"; ++$inc;}
 foreach (@list32r) {print OUT "X$inc\t$_\n"; ++$inc;}
 close (OUT);
-...
+```
+NOTE: metrics has different data types (16 short,16 uint etc), Also created differens between metric list (@diff), for example: diffmedfirst_NDVI= medfirst_NDVI-medlast_NDVI 
+
+```perl
 for my $tile (@tilelist)
 {
 $h=substr $tile,0,3; # push(@harray, $h);
@@ -72,3 +75,4 @@ print "gdal_rasterize -burn 2 -l target $proj\\target.shp $proj\\$tile.bil  \n";
 system("gdal_rasterize -burn 2 -l target $proj\\target.shp $proj\\$tile.bil");
 }
 ```
+
