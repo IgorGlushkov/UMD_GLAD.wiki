@@ -6,6 +6,7 @@ projectname = Test #name
 projpath = c:\test #path to the project directory
 metricspath = c:\test\metrics #path to the directory contains metrics in tiles subfolders 
 cpp = C:\NextGIS_QGIS\MinGW\bin\x86_64-w64-mingw32-g++.exe #path to compilier
+treeJ=C:\NextGIS_QGIS\UMD\tree.exe #path to tree builder
 threads = 1 # number of parallel processes (depends of processers number)
 treethreads = 7 # number of parallel processes for trees (depends of processers number)
 memsize = 1600000000 #memory allocation
