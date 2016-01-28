@@ -25,9 +25,35 @@ resultfile = c:\test\out.vrt #[optional] result .vrt files
 maskclass = 2 #[optional] mask value
 ```
 
-### 2.Calculate extent and rasterize sample data (target/background.shp) 
+### 2.Get tiles list, get metric list, calculate extent and rasterize sample data (target/background.shp) 
 
 ```perl
+@tilelist=readpipe("dir $metrics /A:D /O:N /B"); foreach (@tilelist) {chomp;} #read metric dir
+...
+# if not specific metric list used default metrics from /config folder
+$list="
+";
+if (-e "config/metric16u.txt") {
+	open (DAT, "config/metric16u.txt") or return "no 16-bit u metrics list file";
+	while (<DAT>){
+		chomp($_);
+		push (@list16u,$_);
+		}
+	close (DAT);
+	$num16u=@list16u;
+	}
+ else {print ("Using default 16-bit u metrics list");
+@list16u=split('\n',$list); shift(@list16u); $num16u=@list16u;}
+#metric liste stored in .txt
+open (OUT, ">metric_list.txt");
+print OUT"X1\ttraining\n"; $inc=2;
+foreach (@mainlist){print OUT "X$inc\t$_\n"; ++$inc;}
+foreach (@diff){($out,$in1,$in2)=split('\,',$_); print OUT "X$inc\t$out\n"; ++$inc; print OUT "X$inc\t$out\_3x3\n"; ++$inc; print OUT "X$inc\t$out\_5x5\n"; ++$inc;}
+foreach (@list16s) {print OUT "X$inc\t$_\n"; ++$inc;}
+foreach (@list16u) {print OUT "X$inc\t$_\n"; ++$inc; print OUT "X$inc\t$_\_3x3\n"; ++$inc; print OUT "X$inc\t$_\_5x5\n"; ++$inc;}
+foreach (@list32r) {print OUT "X$inc\t$_\n"; ++$inc;}
+close (OUT);
+...
 for my $tile (@tilelist)
 {
 $h=substr $tile,0,3; # push(@harray, $h);
