@@ -76,7 +76,7 @@ system("gdal_rasterize -burn 2 -l target $proj\\target.shp $proj\\$tile.bil");
 }
 ```
 
-### 4. Export trainings, write class.cpp for export trainings and compile
+### 4. Export trainings - write class.cpp for export trainings and compile
 ```perl
 sub export_training {
 $pi_total=@trainiles; $pi_counter=1;
@@ -170,7 +170,7 @@ INBAND->RasterIO(GF_Read, 0, l1, xsize, smysize, $_, xsize, smysize, GDT_Int16, 
 ";}
 ```
 
-NOTE: Select random samples from trainings (sampling rate 20%)
+NOTE: Select random samples from trainings (sampling rate ($sampling) set from settings)
 
 ```perl
 print OUT"for(y=0; y<smysize; y++) {for(x=0; x<xsize; x++) {
