@@ -48,7 +48,7 @@ Press **OK**.
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Settings.jpg?raw=true)
 -------------------
-### Metric vizualisation
+### Metric visualisation
 Press “Create mosaic” button on UMD panel
 In “Create mosaic” dialog select metric for making mosaic (for ex. you can make 2 mosaic first_* and last_* an use it for change detection maping). 
 
