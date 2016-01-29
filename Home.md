@@ -84,7 +84,8 @@ _NOTE:If you want, use previous result as image mask select previous project fol
 _After script write “--------------Process Complete-----------” close Classification window._
 _Add result layer  (out.vrt) to project._
 
-Check the result
+* Check the result
 Add out.vrt and select image colors and transparency
-Value 1 means background 
+Value 1 = background, 2 = target
 
+![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/test.gif?raw=true)
