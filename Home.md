@@ -71,7 +71,7 @@ Press **OK**.
 
 * Editing target/background.shp
 
-Add polygons to target.shp/background.shp using standart QGIS tools. Target should include features what you want to classify (for ex. forests, forest loss, water etc.) Background is other features, for ex if you whant to separate forest/nonforest or forest loss/ undisturbed area. Landsat based metrics are the multitemporal data and can be aplied for change analysis. 
+Add polygons to target.shp/background.shp using standart QGIS tools. Target should include features what you want to classify (for ex. forests, forest loss, water etc.) Background is all other features, for ex. if you whant to separate forest/nonforest or forest loss/undisturbed area. Landsat based metrics are the multitemporal data and can be aplied for change analysis. 
 
 _NOTE: After changing project settings target.shp/background.shp has been automatically replaced, and changes will not saved, be carefull!_
 
