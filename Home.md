@@ -43,7 +43,7 @@ Change **ulxgrid** to 73095
 
 Change **ulygrid** to 5439495
 
-_!!NOTE: In new GLAD datasets used tiles grid system based on decimal degrees projection this parameters not needed_
+_!!!NOTE: In new GLAD datasets used tiles grid system based on decimal degrees projection this parameters not needed_
 
 Don’t change other parameters.
 
@@ -53,15 +53,15 @@ Press **OK**.
 -------------------
 ### Metric visualisation
 Press “Create mosaic” button on UMD panel
-In “Create mosaic” dialog select metric for making mosaic (for ex. you can make 2 mosaic first_* and last_* an use it for change detection maping). 
+In “Create mosaic” dialog select metric for making mosaic (for ex. you can make 2 mosaic first_* and last_* an use it for change detection mapping). 
 
 RGB mosaic will be created based on channels what you choose.
 
-_NOTE: in current version only few metrics list used for mosaicing._
+_NOTE: in current version only few metrics list used for mosaicing. 
 
-Full set of metrics include more then several hundred raster layers for each tiles. 
+_Full set of metrics include more then several hundred raster layers for each tiles._ 
 
-For classification usually full set of metrics used.
+_For classification usually full set of metrics used._
 
 Press **OK**.
 
@@ -80,12 +80,19 @@ Press “Create mosaic” button on UMD panel
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Class.jpg?raw=true)
 
-_NOTE:If you want, use previous result as image mask select previous project folder as mask file and Taget or Background class and press OK. If you want classify image without mask don’t select anything and press OK._
-_After script write “--------------Process Complete-----------” close Classification window._
-_Add result layer  (out.vrt) to project._
+_NOTE:If you want, use previous result as image mask: select previous project folder 
+_as mask file and Taget or Background class and press OK._ 
+
+_If you want classify image without mask don’t select anything and press OK._
+
+After script write:
+“--------------Process Complete-----------” 
+close Classification window 
 
 * Check the result
+
 Add out.vrt and select image colors and transparency
+
 Value 1 = background, 2 = target
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/test.gif?raw=true)
