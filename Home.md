@@ -86,12 +86,15 @@ _as mask file and Taget or Background class and press OK._
 _If you want classify image without mask don’t select anything and press OK._
 
 After script write:
+
 “--------------Process Complete-----------” 
-close Classification window 
+
+close classification window 
+
 
 * Check the result
 
-Add out.vrt and select image colors and transparency
+Add out.vrt to the project and select image colors and transparency
 
 Value 1 = background, 2 = target
 
