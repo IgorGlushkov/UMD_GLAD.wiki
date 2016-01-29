@@ -28,6 +28,9 @@ After installing plugins can be activated via Manage and install plugins.
 ### Getting start and Manage settings
 * Create project folder (for ex. C:\UMD)
 
+_NOTE: If you want make several classification (for ex. separate forest/nonforest and loss/noloss) add additional folders_
+_for ex. C:\UMD\forest and C:\UMD\loss_
+
 Press button “Create new project” on UMD toolbar.
 
 * Manage settings
@@ -70,7 +73,18 @@ Press **OK**.
 
 Add polygons to target.shp/background.shp using standart QGIS tools. Target should include features what you want to classify (for ex. forests, forest loss, water etc.) Background is other features, for ex if you whant to separate forest/nonforest or forest loss/ undisturbed area. Landsat based metrics are the multitemporal data and can be aplied for change analysis. 
 
-* Start classification and check result
+_NOTE: After changing project settings target.shp/background.shp has been automatically replaced, and changes will not saved, be carefull!_
 
+* Start classification and check result
+Press “Create mosaic” button on UMD panel
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Class.jpg?raw=true)
+
+_NOTE:If you want, use previous result as image mask select previous project folder as mask file and Taget or Background class and press OK. If you want classify image without mask don’t select anything and press OK._
+_After script write “--------------Process Complete-----------” close Classification window._
+_Add result layer  (out.vrt) to project._
+
+Check the result
+Add out.vrt and select image colors and transparency
+Value 1 means background 
+
