@@ -32,6 +32,7 @@ Type Project name and select project folder and data folder (folder with tiles).
 NOTE: You can increase “parallel process for tiles” for hight speed classification, but no more then computer core count.
 Change ulxgrid to 73095
 Change ulygrid to 5439495
+
 !!NOTE: In new GLAD datasets used tiles grid system based on decimal degrees projection this parameters not needed
 
 Don’t change other parameters.
@@ -41,9 +42,20 @@ Press OK.
 -------------------
 ### Metric vizualisation
 Press “Create mosaic” button on UMD panel
-In “Create mosaic” dialog select metric for making mosaic (usually av2575 for forest mapping, av90 and comp for loss maping). RGB mosaic will be created based on channels what you choose.
+In “Create mosaic” dialog select metric for making mosaic (for ex. you can make 2 mosaic first_* and last_* an use it for change detection maping). 
+RGB mosaic will be created based on channels what you choose.
+
 NOTE: in current version only few metrics list used for mosaicing. Full set of metrics include more then several hundred raster layers for each tiles. For classification usually full set of metrics used.
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Mosaic.jpg?raw=true)
 -------------------
 ### Classification
+1.Editing target/background.shp
+
+Add polygons to target.shp/background.shp using standart QGIS tools. Target should include features what you want to classify (for ex. forests, forest loss, water etc.) Background is other features, for ex if you whant to separate forest/nonforest or forest loss/ undisturbed area. Landsat based metrics are the multitemporal data and can be aplied for change analysis. 
+
+2. Start classification and check result
+
+
+
+
