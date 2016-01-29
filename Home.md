@@ -25,17 +25,23 @@ After installing plugins can be activated via Manage and install plugins.
 -------------------
 ### Getting start and Manage settings
 1. Create project folder (for ex. C:\UMD)
+
 Press button “Create new project” on UMD toolbar.
+
 2. Manage settings
-Type Project name and select project folder and data folder (folder with tiles).
+
+Type project name and select project folder and data folder (folder with tiles).
 
 NOTE: You can increase “parallel process for tiles” for hight speed classification, but no more then computer core count.
+
 Change ulxgrid to 73095
+
 Change ulygrid to 5439495
 
 !!NOTE: In new GLAD datasets used tiles grid system based on decimal degrees projection this parameters not needed
 
 Don’t change other parameters.
+
 Press OK.
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Settings.jpg?raw=true)
@@ -43,9 +49,14 @@ Press OK.
 ### Metric vizualisation
 Press “Create mosaic” button on UMD panel
 In “Create mosaic” dialog select metric for making mosaic (for ex. you can make 2 mosaic first_* and last_* an use it for change detection maping). 
+
 RGB mosaic will be created based on channels what you choose.
 
-NOTE: in current version only few metrics list used for mosaicing. Full set of metrics include more then several hundred raster layers for each tiles. For classification usually full set of metrics used.
+NOTE: in current version only few metrics list used for mosaicing. 
+
+Full set of metrics include more then several hundred raster layers for each tiles. 
+
+For classification usually full set of metrics used.
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Mosaic.jpg?raw=true)
 -------------------
@@ -57,5 +68,5 @@ Add polygons to target.shp/background.shp using standart QGIS tools. Target shou
 2. Start classification and check result
 
 
-
+![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Class.jpg?raw=true)
 
