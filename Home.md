@@ -21,7 +21,7 @@ In current version plugin installed via special NextGIS-QGIS installer (ver.fef6
 NOTE: Plugins needs compilied GDAL (c:\NextGIS_QGIS\GDAL), MinGW (c:\NextGIS_QGIS\MinGW) and special UMD tools (c:\NextGIS_QGIS\UMD), include classification.pl and tree.exe files.
 After installing plugins can be activated via Manage and install plugins.
 
-![UMD](https://drive.google.com/open?id=0B-Sx9ICoBa2QcEV4T3BLY3ozbFk)
+![](https://drive.google.com/open?id=0B-Sx9ICoBa2QcEV4T3BLY3ozbFk)
 -------------------
 ### Getting start and Manage settings
 1. Create project folder (for ex. C:\UMD)
@@ -37,13 +37,13 @@ Change ulygrid to 5439495
 Don’t change other parameters.
 Press OK.
 
-![settings](https://drive.google.com/open?id=0B-Sx9ICoBa2QanhYNHFYdktjTEU)
+![](https://drive.google.com/open?id=0B-Sx9ICoBa2QanhYNHFYdktjTEU)
 -------------------
 ### Metric vizualisation
 Press “Create mosaic” button on UMD panel
 In “Create mosaic” dialog select metric for making mosaic (usually av2575 for forest mapping, av90 and comp for loss maping). RGB mosaic will be created based on channels what you choose.
 NOTE: in current version only few metrics list used for mosaicing. Full set of metrics include more then several hundred raster layers for each tiles. For classification usually full set of metrics used.
 
-![mosaic](https://drive.google.com/open?id=0B-Sx9ICoBa2QWUVLdHB3MXhHVFE)
+![](https://drive.google.com/open?id=0B-Sx9ICoBa2QWUVLdHB3MXhHVFE)
 -------------------
 ### Classification
