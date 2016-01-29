@@ -75,7 +75,8 @@ Add polygons to target.shp/background.shp using standart QGIS tools. Target shou
 
 _NOTE: After changing project settings target.shp/background.shp has been automatically replaced, and changes will not saved, be carefull!_
 
-* Start classification and check result
+* Start classification 
+
 Press “Create mosaic” button on UMD panel
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Class.jpg?raw=true)
