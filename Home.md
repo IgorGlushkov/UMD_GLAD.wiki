@@ -54,7 +54,7 @@ In “Create mosaic” dialog select metric for making mosaic (for ex. you can m
 
 RGB mosaic will be created based on channels what you choose.
 
-_NOTE: in current version only few metrics list used for mosaicing. _
+_NOTE: in current version only few metrics list used for mosaicing._
 
 Full set of metrics include more then several hundred raster layers for each tiles. 
 
