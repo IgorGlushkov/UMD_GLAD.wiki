@@ -65,11 +65,12 @@ Press **OK**.
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Mosaic.jpg?raw=true)
 -------------------
 ### Classification
-1.Editing target/background.shp
+
+* Editing target/background.shp
 
 Add polygons to target.shp/background.shp using standart QGIS tools. Target should include features what you want to classify (for ex. forests, forest loss, water etc.) Background is other features, for ex if you whant to separate forest/nonforest or forest loss/ undisturbed area. Landsat based metrics are the multitemporal data and can be aplied for change analysis. 
 
-2. Start classification and check result
+* Start classification and check result
 
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Class.jpg?raw=true)
