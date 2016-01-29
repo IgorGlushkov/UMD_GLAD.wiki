@@ -37,7 +37,7 @@ Change ulygrid to 5439495
 Don’t change other parameters.
 Press OK.
 
-![]()
+![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Mosaic.jpg?raw=true)
 -------------------
 ### Metric vizualisation
 Press “Create mosaic” button on UMD panel
