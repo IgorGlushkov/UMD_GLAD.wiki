@@ -21,7 +21,7 @@ In current version plugin installed via special NextGIS-QGIS installer (ver.fef6
 NOTE: Plugins needs compilied GDAL (c:\NextGIS_QGIS\GDAL), MinGW (c:\NextGIS_QGIS\MinGW) and special UMD tools (c:\NextGIS_QGIS\UMD), include classification.pl and tree.exe files.
 After installing plugins can be activated via Manage and install plugins.
 
-![Screenshots/modul.jpg]
+![](UMD_GLAD/Screenshots/modul.jpg)
 -------------------
 ### Getting start and Manage settings
 1. Create project folder (for ex. C:\UMD)
