@@ -77,7 +77,7 @@ _NOTE: After changing project settings target.shp/background.shp has been automa
 
 * Start classification 
 
-Press “Create mosaic” button on UMD panel
+Press “Run classification” button on UMD panel
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Class.jpg?raw=true)
 
