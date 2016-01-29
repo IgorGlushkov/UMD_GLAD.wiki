@@ -19,7 +19,7 @@ Example data [RussianFarEast]()
 ### Installing
 In current version plugin installed via special NextGIS-QGIS installer (ver.fef6e2b-21.08.2013)
 
-NOTE: Plugins needs compilied GDAL (c:\NextGIS_QGIS\GDAL), MinGW (c:\NextGIS_QGIS\MinGW) and special UMD tools (c:\NextGIS_QGIS\UMD), include classification.pl and tree.exe files.
+_NOTE: Plugins needs compilied GDAL (c:\NextGIS_QGIS\GDAL), MinGW (c:\NextGIS_QGIS\MinGW) and special UMD tools (c:\NextGIS_QGIS\UMD), include classification.pl and tree.exe files._
 
 After installing plugins can be activated via Manage and install plugins.
 
@@ -34,13 +34,13 @@ Press button “Create new project” on UMD toolbar.
 
 Type project name and select project folder and data folder (folder with tiles).
 
-NOTE: You can increase “parallel process for tiles” for hight speed classification, but no more then computer core count.
+_NOTE: You can increase “parallel process for tiles” for hight speed classification, but no more then computer core count._
 
 Change **ulxgrid** to 73095
 
 Change **ulygrid** to 5439495
 
-!!NOTE: In new GLAD datasets used tiles grid system based on decimal degrees projection this parameters not needed
+_!!NOTE: In new GLAD datasets used tiles grid system based on decimal degrees projection this parameters not needed_
 
 Don’t change other parameters.
 
@@ -54,7 +54,7 @@ In “Create mosaic” dialog select metric for making mosaic (for ex. you can m
 
 RGB mosaic will be created based on channels what you choose.
 
-NOTE: in current version only few metrics list used for mosaicing. 
+_NOTE: in current version only few metrics list used for mosaicing. _
 
 Full set of metrics include more then several hundred raster layers for each tiles. 
 
