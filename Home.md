@@ -11,8 +11,8 @@ GLAD team.
 NOTE: Current version works with the previsious Landsat-based metrics dataset 
 (in newest Landsat metrics data used different tiles grid system and projection)
 
-More information about Landsat-based metrics here [Hansen M.C., Potapov P. V. et al. 2013](http://glad.geog.umd.edu/publications/high-resolution-global-maps-21-st-century-forest-cover-change)
-Example data [here]()
+More information about Landsat-based metrics [Hansen M.C., Potapov P. V. et al. 2013](http://glad.geog.umd.edu/publications/high-resolution-global-maps-21-st-century-forest-cover-change)
+Example data [RussianFarEast]()
 
 -------------------
 ### Installing
