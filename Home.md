@@ -37,13 +37,13 @@ Change ulygrid to 5439495
 Don’t change other parameters.
 Press OK.
 
-![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Mosaic.jpg?raw=true)
+![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Settings.jpg?raw=true)
 -------------------
 ### Metric vizualisation
 Press “Create mosaic” button on UMD panel
 In “Create mosaic” dialog select metric for making mosaic (usually av2575 for forest mapping, av90 and comp for loss maping). RGB mosaic will be created based on channels what you choose.
 NOTE: in current version only few metrics list used for mosaicing. Full set of metrics include more then several hundred raster layers for each tiles. For classification usually full set of metrics used.
 
-![]()
+![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Mosaic.jpg?raw=true)
 -------------------
 ### Classification
